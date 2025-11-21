@@ -1,1 +1,0 @@
-bind two identical numbers
